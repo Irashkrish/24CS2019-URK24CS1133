@@ -1,38 +1,50 @@
-# \# Experiment 1: Git Essentials
+\# Experiment 1: Git Essentials
 
-# Course Code: 24CS2019
+Course Code: 24CS2019
 
-# Experiment Number: 01
+Experiment Number: 01
 
-# \## Aim
+\## Aim
 
-# To perform basic Git operations.
+To perform basic Git operations.
 
-# \## Student Details
+\## Student Details
 
-# Name: IRASH A
+Name: IRASH A
 
-# Register Number: URK24CS1133
+Register Number: URK24CS1133
 
-# \## Git Operations
+\## Git Operations
 
-# 1\. Git Configuration
+1\. Git Configuration
 
-# 2\. Repository Cloning
+2\. Repository Cloning
 
-# 3\. Git Add
+3\. Git Add
 
-# 4\. Git Commit
+4\. Git Commit
 
-# 5\. Git Push
+5\. Git Push
 
-# 6\. Branch Creation
+6\. Branch Creation
 
-# 7\. Pull Request
+7\. Pull Request
 
-# 8\. Merge
+8\. Merge
 
-# \## Result
+\## Result
 
-# Git operations were successfully performed.
+Git operations were successfully performed.
+
+
+
+
+
+\## Feature Update
+
+This content was added using a separate Git branch.
+
+Branch Name: feature-update
+
+Purpose: To demonstrate Git branching.
 
